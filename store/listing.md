@@ -112,7 +112,7 @@ Google asks for this even when data never leaves the computer.
 for anything other than the single purpose, and not used for credit or lending.
 Read each one before ticking it.
 
-**Privacy policy URL:** `https://OWNER.github.io/cofre/privacy.html`
+**Privacy policy URL:** `https://cofre-app.github.io/cofre/privacy.html`
 
 ## Distribution
 
@@ -127,7 +127,7 @@ Replace the address in brackets first.
 ```
 This extension works with the Cofre app for Windows (10 or 11).
 
-1. Install Cofre from [https://github.com/OWNER/cofre/releases/latest]. It is not code-signed, so Windows may ask: choose More info, then Run anyway.
+1. Install Cofre from [https://github.com/cofre-app/cofre/releases/latest]. It is not code-signed, so Windows may ask: choose More info, then Run anyway.
 2. Install the extension, then open Cofre and choose "Create a new vault". Any location and master password will do.
 3. Open any website's sign-up or login page and type a made-up user name and password. Do not submit the form.
 4. Click the Cofre button. Cofre asks whether to allow the browser: click Allow, go back to the page and click the Cofre button again.
@@ -141,6 +141,8 @@ No account or payment is needed.
 
 1. In the dashboard choose "Add new item" and upload the zip. This makes a draft; nothing is public.
 2. Copy the item's ID: 32 letters, shown with the item and in the page's address.
-3. Add that ID to `allowed_origins` in `windows/bridge/dev.cofre.bridge.json`, and build and share a new installer. Older versions of Cofre refuse the store's copy.
+3. Done for `cjdahemimdcejofolaodpoohkljlcooa`: it is in `allowed_origins` in
+   `windows/bridge/dev.cofre.bridge.json`, next to the ID of the copy in the installer.
+   Cofre 1.2.2 and later accept the store's copy; older versions refuse it.
 4. Publish the public repository with its web page, and the new installer as a release.
 5. Fill in the fields above and submit for review.

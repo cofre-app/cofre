@@ -4,6 +4,7 @@
   "path": "cofre_bridge.exe",
   "type": "stdio",
   "allowed_origins": [
-    "chrome-extension://fhbdbafhgbnhabajhfaeajpkeeendiap/"
+    "chrome-extension://fhbdbafhgbnhabajhfaeajpkeeendiap/",
+    "chrome-extension://cjdahemimdcejofolaodpoohkljlcooa/"
   ]
 }
