@@ -1,0 +1,110 @@
+{
+  "description": {
+    "message": "Completa y guarda datos de acceso con tu bóveda de Cofre cuando haces clic en su botón."
+  },
+  "button": {
+    "message": "Completar con Cofre"
+  },
+  "working": {
+    "message": "Consultando a Cofre…"
+  },
+  "notAPage": {
+    "message": "Primero abre la página de inicio de sesión de un sitio web y después haz clic en este botón."
+  },
+  "notInstalled": {
+    "message": "Este navegador no encuentra Cofre. Instala la app Cofre en este computador y reinicia el navegador."
+  },
+  "notRunning": {
+    "message": "Cofre no está abierto."
+  },
+  "locked": {
+    "message": "Cofre está bloqueado. Desbloquéalo y vuelve a hacer clic en este botón."
+  },
+  "open": {
+    "message": "Abrir Cofre"
+  },
+  "approvalNeeded": {
+    "message": "Cofre está preguntando si permites este navegador. Haz clic en Permitir y después vuelve a hacer clic en este botón."
+  },
+  "declined": {
+    "message": "Este navegador no tiene permiso para usar Cofre. Para cambiarlo, reinicia Cofre y vuelve a hacer clic en este botón."
+  },
+  "noMatch": {
+    "message": "Ninguna entrada de Cofre tiene $HOST$ como sitio web.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "noMatchHint": {
+    "message": "Para usar una aquí, edítala en Cofre y pon esta dirección como su sitio web."
+  },
+  "noMatchHttp": {
+    "message": "Esta página no está cifrada (http), así que solo se ofrecen entradas guardadas con http://."
+  },
+  "noFields": {
+    "message": "En esta página no hay un formulario de acceso que Cofre pueda completar. Copia y pega desde Cofre."
+  },
+  "choose": {
+    "message": "Elige los datos de acceso para $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notSecure": {
+    "message": "Esta página no está cifrada (http). Otras personas en la red podrían leer lo que envías."
+  },
+  "filled": {
+    "message": "Listo."
+  },
+  "filledUser": {
+    "message": "Nombre de usuario listo. Continúa al paso siguiente y vuelve a hacer clic en este botón para la contraseña."
+  },
+  "filledPassword": {
+    "message": "Contraseña lista."
+  },
+  "pageChanged": {
+    "message": "La página cambió. Inténtalo de nuevo."
+  },
+  "noTitle": {
+    "message": "(sin título)"
+  },
+  "error": {
+    "message": "Algo salió mal. Inténtalo de nuevo o actualiza Cofre."
+  },
+  "saveQuestion": {
+    "message": "¿Guardar estos datos de acceso en Cofre?"
+  },
+  "saveNew": {
+    "message": "Guardar como entrada nueva"
+  },
+  "saveUpdate": {
+    "message": "Actualizar «$TITLE$»",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadySaved": {
+    "message": "Estos datos de acceso ya están guardados en Cofre."
+  },
+  "orFill": {
+    "message": "O completa con datos guardados:"
+  },
+  "passwordsDiffer": {
+    "message": "Las contraseñas escritas en esta página no son iguales. Para guardar, corrígelas y vuelve a hacer clic en este botón."
+  },
+  "finishInCofre": {
+    "message": "Revisa los datos en Cofre y haz clic en Guardar allí."
+  },
+  "busy": {
+    "message": "Cofre tiene otra cosa abierta. Termínala o ciérrala y vuelve a hacer clic en este botón."
+  },
+  "howToSave": {
+    "message": "Para guardar datos nuevos, escríbelos en la página y haz clic en este botón antes de iniciar sesión."
+  }
+}

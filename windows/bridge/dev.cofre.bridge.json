@@ -1,0 +1,9 @@
+{
+  "name": "dev.cofre.bridge",
+  "description": "Lets the Cofre browser extension reach the Cofre app",
+  "path": "cofre_bridge.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://fhbdbafhgbnhabajhfaeajpkeeendiap/"
+  ]
+}

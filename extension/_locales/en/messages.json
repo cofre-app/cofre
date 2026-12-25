@@ -1,0 +1,110 @@
+{
+  "description": {
+    "message": "Fills in and saves logins with your Cofre vault when you click its button."
+  },
+  "button": {
+    "message": "Fill in with Cofre"
+  },
+  "working": {
+    "message": "Asking Cofre…"
+  },
+  "notAPage": {
+    "message": "Open the login page of a website first, then click this button."
+  },
+  "notInstalled": {
+    "message": "This browser can't find Cofre. Install the Cofre app on this computer, then restart the browser."
+  },
+  "notRunning": {
+    "message": "Cofre isn't open."
+  },
+  "locked": {
+    "message": "Cofre is locked. Unlock it, then click this button again."
+  },
+  "open": {
+    "message": "Open Cofre"
+  },
+  "approvalNeeded": {
+    "message": "Cofre is asking whether to allow this browser. Click Allow there, then click this button again."
+  },
+  "declined": {
+    "message": "This browser isn't allowed to use Cofre. To change that, restart Cofre and click this button again."
+  },
+  "noMatch": {
+    "message": "No entry in Cofre has $HOST$ as its website.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "noMatchHint": {
+    "message": "To use one here, edit it in Cofre and set its website to this address."
+  },
+  "noMatchHttp": {
+    "message": "This page isn't encrypted (http), so only entries saved with http:// are offered."
+  },
+  "noFields": {
+    "message": "There's no login box on this page that Cofre can fill in. Copy and paste from Cofre instead."
+  },
+  "choose": {
+    "message": "Choose a login for $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "notSecure": {
+    "message": "This page isn't encrypted (http). Others on the network could read what you send."
+  },
+  "filled": {
+    "message": "Filled in."
+  },
+  "filledUser": {
+    "message": "User name filled in. Continue to the next step, then click this button again for the password."
+  },
+  "filledPassword": {
+    "message": "Password filled in."
+  },
+  "pageChanged": {
+    "message": "The page changed. Try again."
+  },
+  "noTitle": {
+    "message": "(no title)"
+  },
+  "error": {
+    "message": "Something went wrong. Try again, or update Cofre."
+  },
+  "saveQuestion": {
+    "message": "Save this login in Cofre?"
+  },
+  "saveNew": {
+    "message": "Save as a new entry"
+  },
+  "saveUpdate": {
+    "message": "Update “$TITLE$”",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "alreadySaved": {
+    "message": "This login is already saved in Cofre."
+  },
+  "orFill": {
+    "message": "Or fill in a saved login:"
+  },
+  "passwordsDiffer": {
+    "message": "The passwords typed on this page aren't the same. To save the login, correct them and click this button again."
+  },
+  "finishInCofre": {
+    "message": "Check the details in Cofre, then click Save there."
+  },
+  "busy": {
+    "message": "Cofre has something else open. Finish or close it, then click this button again."
+  },
+  "howToSave": {
+    "message": "To save a new one, type your login on the page and click this button before you sign in."
+  }
+}
