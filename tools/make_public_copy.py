@@ -35,4 +35,7 @@ for page in ('index.html', 'privacy.html'):
     open(os.path.join(site, page), 'w', encoding='utf-8', newline='\n').write(text)
 shutil.copy(os.path.join(ROOT, 'assets', 'app_icon.png'), os.path.join(site, 'icon.png'))
 open(os.path.join(site, '.nojekyll'), 'w').close()
+workflows = os.path.join(OUT, '.github', 'workflows')
+os.makedirs(workflows)
+shutil.copy(os.path.join(ROOT, 'store', 'publish-release.yml'), workflows)
 print(f'{count} files and the web page are in {OUT}')

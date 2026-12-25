@@ -1,0 +1,31 @@
+# Publishes a release again as GitHub's own bot, so the release page doesn't
+# show a personal account. First make the release (a draft is fine), then:
+#   gh workflow run publish-release.yml --repo cofre-app/cofre -f tag=v1.2.3
+name: Publish release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - run: |
+          set -euo pipefail
+          mkdir files
+          gh release download "$TAG" --dir files
+          gh release view "$TAG" --json body --jq .body > notes.md
+          title=$(gh release view "$TAG" --json name --jq .name)
+          target=$(gh release view "$TAG" --json targetCommitish --jq .targetCommitish)
+          test -n "$(ls files)"
+          # The new one is complete before the old one goes away.
+          gh release create "$TAG-new" files/* --draft --target "$target" --title "$title" --notes-file notes.md
+          gh release delete "$TAG" --yes
+          gh release edit "$TAG-new" --tag "$TAG" --draft=false --latest
